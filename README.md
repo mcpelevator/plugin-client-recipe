@@ -1,20 +1,9 @@
-# mcpelevator client recipe
+# Example client recipe
 
-This static plugin adds a client configuration with `url` and `token` fields to **Add to client**. Its two grants read the selected endpoint URL and insert a credential placeholder. It contains no worker and never receives a token.
+[example-recipe/plugin.yml](example-recipe/plugin.yml) is the entire plugin. It defines the publisher namespace, name, version, support details and configuration for a static MCP client recipe. The two grants read the selected endpoint URL and insert a token placeholder.
 
-## Reproduce the release
+In **Settings → Plugins → Install from GitHub**, enter `mcpelevator/plugin-client-recipe`, choose **Find plugins**, select **io.github.mcpelevator/example-recipe**, and stage it. Compare the version and grants, then approve. Open **Add to client** on a Server or group to use it.
 
-Install the gateway's Python SDK at the revision used for v0.1.0.
+To publish an update, edit the YAML, increase its version, and merge the change to the default branch. The repository URL stays the same. A repository can contain additional plugins, each with YAML in its own top-level folder.
 
-```sh
-uv tool install 'git+https://github.com/pacnpal/mcpelevator.git@af8ac2f494f33b43c28146b8eccf95ad89b4af15#subdirectory=backend/sdk'
-mcpe-recipe validate recipe.json
-mcpe-recipe pack recipe.json > plugin.mcpe.json
-python3 test_recipe.py plugin.mcpe.json
-```
-
-Enable immutable releases in this repository’s Settings → General → Releases before publishing. Draft a release at the source commit, attach the packed file, and publish the matching `vX.Y.Z` tag. Issues and updates belong here. Tooling and recipe are MIT licensed.
-
-## Install
-
-In Settings → Plugins choose **Install from GitHub** and enter this repository’s URL. Select v0.1.0, stage it, check the digest and grants, and approve. For an offline gateway, download the asset from the release and check its SHA-256 against the registry record or the GitHub asset digest. Place it under the read-only mount as `io.github.pacnpal/client-recipe.json` and approve it in Settings. Open **Add to client** for a Server or group to use the recipe.
+The pre-transfer `io.github.pacnpal/client-recipe` pilot was withdrawn. The maintained first-party recipe is `org.mcpelevator/client-recipe` in the [official collection](https://github.com/mcpelevator/official-plugins). Each package ID has its own local approval.
