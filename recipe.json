@@ -1,8 +1,0 @@
-{
-  "kind": "client.recipe@1",
-  "namespace": "io.github.pacnpal",
-  "name": "client-recipe",
-  "version": "0.1.0",
-  "urlField": "url",
-  "credentialField": "token"
-}

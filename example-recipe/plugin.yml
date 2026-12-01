@@ -1,0 +1,10 @@
+namespace: io.github.mcpelevator
+name: example-recipe
+version: 0.1.0
+summary: Add an example client configuration with an endpoint URL and a token placeholder.
+license: MIT
+support: https://github.com/mcpelevator/plugin-client-recipe/issues
+manifest:
+  kind: client.recipe@1
+  urlField: url
+  credentialField: token

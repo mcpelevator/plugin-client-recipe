@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "advisory": null,
+      "contributions": [
+        "client.recipe@1"
+      ],
+      "dependencies": {},
+      "digest": "816ed3beb2601ecb62fc4f34dafd78c6a291d2be5ad7f4d49a7f3b0f4b448b16",
+      "grants": [
+        "endpoint.url",
+        "credential.placeholder"
+      ],
+      "host_api": "^1.0.0",
+      "id": "io.github.mcpelevator/example-recipe",
+      "license": "MIT",
+      "owner_id": 363257414,
+      "path": "example-recipe/plugin.yml",
+      "reason": null,
+      "repository": "mcpelevator/plugin-client-recipe",
+      "repository_id": 1478158368,
+      "reviewed_by": "mcpelevator/plugin-client-recipe maintainers",
+      "runtime": "static",
+      "size": 250,
+      "status": "listed",
+      "summary": "Add an example client configuration with an endpoint URL and a token placeholder.",
+      "support": "https://github.com/mcpelevator/plugin-client-recipe/issues",
+      "version": "0.1.0"
+    }
+  ],
+  "schema_version": 2
+}
